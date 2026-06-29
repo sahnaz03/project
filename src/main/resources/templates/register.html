@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Registration | Scope India</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/registerstyle.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="/css/footerStyle.css">
+</head>
+<body>
+
+
+<div th:replace="common/header :: header"></div>
+
+
+
+
+<!-- Header -->
+<div class="top-header">
+    Course Registration at SCOPE INDIA
+</div>
+
+<!-- Sub Header -->
+<div class="sub-header">
+    <h3>Center for Software, Networking, & Cloud Education</h3>
+    <p>
+        One of India's best Training destinations for Software, Networking, DevOps and Cloud Computing courses with 18 years of Industrial experience. Over 1,000 students find their dream careers each year, and we have assisted more than 15,000 students so far.
+    </p>
+</div>
+
+<!-- Form  -->
+<section class="form-section" >
+    <div class="container">
+
+        <!--<form class="scope-form">-->
+
+
+                <form class="scope-form" action="/register" method="post" th:object="${register}">
+
+                <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Full Name (required)</label>
+                        <input type="text" name="name" required class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Date of Birth (required)</label>
+                        <input type="date" required name="dob" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Gender (required)</label>
+                           <div class="gender-box">
+                              <input type="radio" required name="gender" value="male"> Male
+                              <input type="radio" name="gender" value="female"> Female
+                               <input type="radio" name="gender" value="other"> Other
+                           </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                      <label>Educational Qualification</label>
+                      <input type="text" name="degree" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                       <label>Mobile Number (required)</label>
+                       <input type="text" name="number" class="form-control">
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Email (required)</label>
+                        <input type="email" name="email" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                       <label>Guardian's Name</label>
+                        <input type="text" name="guardian_name" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                    <label>Guardian's Occupation</label>
+                    <input type="text" name="guardian_occupation" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                    <label>Guardian's Mobile</label>
+                    <input type="text" name="guardian_number" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Choose your Course</label>
+                        <select name="course" class="form-select">
+                            <option selected>choose your course!</option>
+
+                            <optgroup label="Software Development">
+                                <option>Java Full Stack Development</option>
+                                <option>Python Full Stack Development</option>
+                                <option>MERN Stack Development</option>
+                                <option>PHP Full Stack Development</option>
+                            </optgroup>
+
+                            <optgroup label=" software Testing">
+                                <option>Software Testing</option>
+                                <option>Selenium Testing</option>
+                            </optgroup>
+
+                            <optgroup label="Cloud & DevOps">
+                                <option>DevOps with AWS</option>
+                                <option>AWS Cloud</option>
+                                <option>Azure Cloud</option>
+                            </optgroup>
+
+                            <optgroup label="Data & AI">
+                                <option>Data Science</option>
+                                <option>Machine Learning</option>
+                            </optgroup>
+
+                            <optgroup label="Networking & Security">
+                                <option>Cyber Security</option>
+                                <option>Ethical Hacking</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Training Mode(required)</label>
+                        <input type="radio" name="training_mode" value="online"> Live online
+                        <input type="radio" name="training_mode" value="classroom"> Classroom
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Scope INDIA Location(required)</label>
+                        <input type="radio" name="location" value="Technopark TVM"> Technopark TVM
+                        <input type="radio" name="location" value="Thampanoor TVM"> Thampanoor TVM<br>
+                        <input type="radio" name="location" value="kochi"> kochi
+                        <input type="radio" name="location" value="Nagercoil"> Nagercoil
+                        <input type="radio" name="location" value="online"> Online
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Preferred training Timings(required)</label>
+                        <input type="checkbox" name="timing" value="8am-10am"> Between 8am-10am<br>
+                        <input type="checkbox" name="timing" value="9am-1pm"> Between 9am-1pm<br>
+                        <input type="checkbox" name="timing" value="1pm-6pm"> Between 1pm-6pm<br>
+                        <input type="checkbox" name="timing" value="6pm-10pm"> Between 6pm-10pm<br>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Address</label>
+                        <input type="text" name="address" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Country</label>
+                        <input type="text" name="country" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>State</label>
+                        <input type="text" name="state" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>City</label>
+                        <input type="text" name="city" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="field-card">
+                        <label>Pin/zip Code</label>
+                        <input type="number" name="pin" class="form-control">
+                    </div>
+                </div>
+                <div class="col-12 mt-4">
+                    <button class="scope-submit-btn" name="btn">
+                        COMPLETE REGISTRATION>>>>
+                    </button>
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</section>
+<div th:replace="common/footer:: footer"></div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

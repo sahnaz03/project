@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Scope India</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="/css/footerStyle.css">
+
+    <style>
+        /* Custom Styles for Login Card */
+        body {
+            background-color: #f8f9fa;
+        }
+        .login-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 70vh;
+        }
+        .login-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 450px;
+        }
+        .scope-btn {
+            background-color: #0b1c3e; /* Scope India dark blue color */
+            color: white;
+            width: 100%;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+        .scope-btn:hover {
+            background-color: #f7941d; /* Scope India orange color */
+            color: white;
+        }
+        .toggle-link {
+            color: #0b1c3e;
+            cursor: pointer;
+            text-decoration: underline;
+            text-align: center;
+            display: block;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .toggle-link:hover {
+            color: #f7941d;
+        }
+    </style>
+</head>
+<body>
+<!-- Header from your existing project -->
+<!--<div th:replace="common/header :: header"></div>-->
+<section class="login-wrapper">
+    <div class="login-card">
+        <h3 class="text-center mb-4" style="color: #0b1c3e; font-weight: bold;">Student Login</h3>
+
+        <!-- ========================================== -->
+        <!-- 1. STANDARD LOGIN SECTION (Username/Password) -->
+        <!-- ========================================== -->
+        <div id="standardLoginSection">
+            <form action="/login" method="post">
+                <div class="mb-3">
+                    <label class="form-label">Username</label>
+                    <input type="text" name="username" class="form-control" placeholder="Enter your username" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" name="password" class="form-control" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="scope-btn mt-2">LOGIN</button>
+            </form>
+
+            <!-- This triggers the JavaScript to show the OTP section -->
+            <span class="toggle-link" onclick="toggleForms('firstTime')">
+            First time login? Click here
+        </span>
+        </div>
+
+
+        <!-- ========================================== -->
+        <!-- 2. FIRST TIME LOGIN SECTION (Email/Send OTP) -->
+        <!-- ========================================== -->
+        <!-- Notice the style="display: none;" - It is hidden by default -->
+        <div id="firstTimeLoginSection" style="display: none;">
+            <p class="text-muted text-center" style="font-size: 14px;">
+                Please enter your registered email address. We will send you an OTP to set up your password.
+            </p>
+
+            <form action="/send-otp" method="post">
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" name="email" class="form-control" placeholder="Enter registered email" required>
+                </div>
+
+                <button type="submit" class="scope-btn mt-2">SEND OTP</button>
+            </form>
+
+            <!-- This triggers the JavaScript to go back to Standard Login -->
+            <span class="toggle-link" onclick="toggleForms('standard')">
+            Back to standard login
+        </span>
+        </div>
+
+    </div>
+</section>
+<!-- Footer from your existing project -->
+<!--<div th:replace="common/footer:: footer"></div>-->
+<!-- JavaScript to toggle between the two forms -->
+<script>
+    function toggleForms(viewType) {
+        // Get the HTML elements
+        const standardSection = document.getElementById('standardLoginSection');
+        const firstTimeSection = document.getElementById('firstTimeLoginSection');
+
+        if (viewType === 'firstTime') {
+            // Hide Standard, Show First Time
+            standardSection.style.display = 'none';
+            firstTimeSection.style.display = 'block';
+        } else if (viewType === 'standard') {
+            // Hide First Time, Show Standard
+            standardSection.style.display = 'block';
+            firstTimeSection.style.display = 'none';
+        }
+    }
+</script>
+</body>

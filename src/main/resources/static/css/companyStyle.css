@@ -1,0 +1,36 @@
+#course_image_box {
+    background-color: #ffffff;
+    text-align: center;
+    border-top: 4px solid #04145F;
+    border-bottom: 4px solid #F1C40F; /* The yellow line from your image */
+    padding: 15px 0 25px 0; /* Top and bottom spacing */
+}
+
+/* Heading */
+#course_h4 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0b2c6b;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+/* Logo container using Flexbox */
+.logo-container {
+    display: flex;
+    justify-content: space-evenly; /* This creates equal gaps between logos */
+    align-items: center;           /* Centers logos vertically */
+    flex-wrap: wrap;               /* Allows logos to move to next line on mobile */
+    max-width: 1200px;             /* Keeps logos from spreading too far on huge screens */
+    margin: 0 auto;                /* Centers the container itself */
+    padding: 0 20px;
+}
+
+/* Individual Logo Settings */
+.course_image {
+    max-width: 100px;  /* Max width of logo */
+    height: auto;      /* Keeps aspect ratio */
+    max-height: 45px;  /* Ensures all logos look roughly the same size */
+    object-fit: contain;
+    margin: 10px;      /* Small buffer for mobile wrapping */
+}

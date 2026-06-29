@@ -1,0 +1,116 @@
+.top-header{
+    background: linear-gradient(#0b1c5d, #04114D);
+    color: #f8c300;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 15px;
+    border-bottom: 1px solid #C7AC20;
+    border-top: 2px solid #C7AC20;
+}
+.sub-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+.sub-header h3 {
+    color: #04114D;
+    font-weight: bold;
+}
+
+.sub-header p {
+font-family: Viga;
+    color: #0b27a8;
+
+    font-size: 120%;
+    font-weight: normal;
+    text-align: justify;
+    padding: 15px;
+    margin-top: -21px;
+    margin-bottom: 0px;
+}
+/* Section Background */
+.contact-section {
+    background-color: #04145f; /* Deep Navy */
+    padding: 60px 0;
+    position: relative;
+}
+
+/* The Yellow Border Cards */
+.custom-card {
+    background: #fff;
+    border: 3px solid #fec007; /* Bright Yellow */
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Image Card Styling */
+.image-wrapper {
+    position: relative;
+    height: 100%;
+}
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.dark-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    right: 10px;
+    background: rgba(53, 53, 53, 0.9); /* Dark Gray box from image */
+    color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Info Card Content */
+.info-padding {
+    padding: 30px 25px;
+}
+
+.card-title-red {
+    color: #cc0000; /* Bold Red */
+    font-weight: 800;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.card-address {
+    color: #04145f;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+/* THE BUTTONS (Match previous image) */
+.full-width-btn {
+    display: block;
+    width: 100%; /* Spans full width of card content */
+    background-color: #2b3a6d; /* Muted Navy Blue */
+    color: #fff !important;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: left; /* Left aligned text like image */
+    transition: 0.3s ease;
+}
+
+.full-width-btn:hover {
+    background-color: #1e2952;
+    transform: translateX(5px);
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    .custom-card { margin-bottom: 20px; }
+    .social-float { display: none; }
+}

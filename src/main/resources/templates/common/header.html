@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+
+<nav class="navbar navbar-expand-lg custom-navbar" th:fragment="header">
+    <div class="container-fluid px-5"> <!-- Added padding for spacing -->
+
+        <!-- Logo -->
+        <a class="navbar-brand" th:href="@{/}">
+            <img th:src="@{/images/scopeindia-logo.webp}" alt="Scope India" class="logo">
+        </a>
+
+<!--         Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+        </button>
+
+
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav align-items-center"> <!-- Center items vertically -->
+
+                <li class="nav-item">
+                    <a class="nav-link nav-link-hero" th:href="@{/}">Hero</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/Course}">Courses</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-link-reg" th:href="@{/register}">Registration</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/placements}">Placements</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/about}">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/contact}">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/login}">Login</a>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Google Rating Image -->
+        <div class="rating d-none d-lg-block">
+            <img th:src="@{/images/google-rating-scope-india.webp}" alt="rating">
+        </div>
+
+    </div>
+</nav>
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const toggleBtn = document.getElementById("toggleBtn");
+        const navbar = document.getElementById("navbarNav");
+
+        toggleBtn.addEventListener("click", function () {
+
+            // Toggle menu
+            navbar.classList.toggle("show");
+
+            // Toggle icon
+            if (toggleBtn.innerHTML === "☰") {
+                toggleBtn.innerHTML = "✖";
+            } else {
+                toggleBtn.innerHTML = "☰";
+            }
+        });
+
+    });
+</script>
+</html>

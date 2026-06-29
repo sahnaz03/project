@@ -1,0 +1,108 @@
+/* General Body Background */
+body {
+    background:linear-gradient(90deg, rgb(4 11 45) 0%, #04145f 100%);
+
+    margin: 0;
+    padding: 0;
+}
+
+.custom-navbar {
+    /* Background image + dark blue gradient */
+    background:url(/images/scopeindia-bkg.png), linear-gradient(90deg, rgb(4 11 45) 0%, #04145f 100%);
+
+
+    padding: 15px 0 !important;
+    min-height: 120px;
+    /* The yellow border at the bottom seen in the image */
+    border-bottom: 3px solid #fec007;
+    position: relative;
+}
+
+.logo {
+    height: auto;
+    width: 180px;
+    filter: drop-shadow(0px 0px 5px rgba(0,0,0,0.5));
+}
+
+/* Nav Links Base Style */
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 700;
+    text-transform: uppercase; /* Match the image's uppercase text */
+    font-size: 14px;
+    margin: 0 8px;
+
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fec007 !important;
+}
+
+/* "HERO" Button Styling (Ghost Border) */
+.nav-link-hero:active{
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    padding: 8px 15px !important;
+    color: #fec007 !important; /* Yellow text for Hero */
+}
+
+/* "REGISTRATION" Button Styling (Red) */
+.nav-link-reg {
+    background-color: #ff0000 !important;
+    color: white !important;
+    padding: 8px 18px !important;
+    border-radius: 6px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.nav-link-reg:hover {
+    background-color: #cc0000 !important;
+}
+
+/* Rating Image size */
+.rating img {
+    height: 90px;
+    width: auto;
+}
+.navbar-toggler {
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Menu */
+.nav-menu {
+    display: none;
+    flex-direction: column;
+    background: #0b1f6d;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    text-align: center;
+}
+
+/* Active state */
+.nav-menu.show {
+    display: flex;
+}
+
+.nav-menu a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+/* Mobile adjustments */
+@media (max-width: 991px) {
+    .navbar-nav {
+        background: rgba(4, 20, 95, 0.95);
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .nav-item {
+        margin: 10px 0;
+    }
+}

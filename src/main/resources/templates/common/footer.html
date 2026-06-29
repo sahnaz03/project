@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" href="/css/footerStyle.css">
+</head>
+<body>
+
+<footer th:fragment="footer" class="footer-container">
+    <div class="footer-content">
+
+        <!-- Row 1: Locations -->
+        <div class="footer-locations">
+            We are located at Technopark TVM | Thampanoor TVM | Kochi, Kerala | Nagercoil, Tamil Nadu
+        </div>
+
+        <!-- Row 2: Contact Info -->
+        <div class="footer-contact">
+            <span>9745936073 (TPK)</span>
+            <span>9745936073 (TVM)</span>
+            <span>7592939481 (EKM)</span>
+            <span>8075536185 (NGL)</span>
+            <a href="mailto:info@scopeindia.org" class="email-link">info@scopeindia.org</a>
+        </div>
+
+        <!-- Row 3: Rights and Bottom Links -->
+        <div class="footer-bottom">
+            <span>All Rights Reserved</span>
+            <span class="company-name">SCOPE INDIA & SUFFIX E SOLUTIONS PRIVATE LIMITED</span>
+            <span>© 2007-2025</span>
+            <span class="separator">|</span>
+            <a th:href="@{/privacy-policy}">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a th:href="@{/blog}">Blog</a>
+        </div>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="scroll-to-top" title="Go to top">
+            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5z"/>
+            </svg>
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>

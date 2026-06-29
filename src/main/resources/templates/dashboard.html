@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+</head>
+
+<body>
+
+<div class="header">
+    Welcome to Dashboard 🎉
+</div>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a th:href="@{/}">🏠 Home</a>
+
+        <a th:href="@{/login}">🚪 Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <div class="card">
+
+            <!-- Title + Edit Button -->
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>User Details</h2>
+
+                <a th:href="@{/editProfile}"
+                   style="background:#007bff;
+                          color:white;
+                          padding:8px 15px;
+                          text-decoration:none;
+                          border-radius:6px;
+                          font-size:14px;">
+                    ✏ Edit
+                </a>
+            </div>
+
+            <hr>
+
+            <div class="info">
+
+                <p><b>Name:</b> <span th:text="${user.name}"></span></p>
+                <p><b>DOB:</b> <span th:text="${user.dob}"></span></p>
+                <p><b>Gender:</b> <span th:text="${user.gender}"></span></p>
+                <p><b>Education:</b> <span th:text="${user.degree}"></span></p>
+                <p><b>Mobile:</b> <span th:text="${user.number}"></span></p>
+                <p><b>Email:</b> <span th:text="${user.email}"></span></p>
+                <p><b>Guardian Name:</b> <span th:text="${user.guardian_name}"></span></p>
+                <p><b>Guardian Occupation:</b> <span th:text="${user.guardian_occupation}"></span></p>
+                <p><b>Guardian Mobile:</b> <span th:text="${user.guardian_number}"></span></p>
+                <p><b>Course:</b> <span th:text="${user.course}"></span></p>
+                <p><b>Training Mode:</b> <span th:text="${user.training_mode}"></span></p>
+                <p><b>Location:</b> <span th:text="${user.location}"></span></p>
+                <p><b>Timing:</b> <span th:text="${user.timing}"></span></p>
+                <p><b>Address:</b> <span th:text="${user.address}"></span></p>
+                <p><b>Country:</b> <span th:text="${user.country}"></span></p>
+                <p><b>State:</b> <span th:text="${user.state}"></span></p>
+                <p><b>City:</b> <span th:text="${user.city}"></span></p>
+                <p><b>Pincode:</b> <span th:text="${user.pin}"></span></p>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

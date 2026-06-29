@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="/css/companyStyle.css">
+    <link rel="stylesheet" href="/css/footerStyle.css">
+    <link rel="stylesheet" href="/css/contactStyle.css">
+</head>
+<body>
+<div th:replace="common/header :: header"></div>
+<div class="top-header">
+    SCOPE INDIA Locations & Contact Details
+</div>
+<div class="sub-header">
+    <h3>Center for Software, Networking, & Cloud Education</h3>
+    <p>
+        One of India's best Training destinations for Software, Networking, DevOps and Cloud Computing courses with 18 years of Industrial experience. Over 1,000 students find their dream careers each year, and we have assisted more than 15,000 students so far.
+    </p>
+</div>
+<section class="contact-section py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Card 1: Image Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card h-100">
+                    <div class="image-wrapper">
+                        <img src="/images/contact-scope-india.webp" alt="Support" class="img-fluid">
+                        <div class="dark-overlay">
+                            <h5 class="fw-bold mb-1">SCOPE INDIA is open 365 days a year</h5>
+                            <p class="small mb-0">Call us now if you are looking for an IT job or adding more skills to your career</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Trivandrum -->
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card info-padding h-100">
+                    <h4 class="card-title-red">SCOPE INDIA Trivandrum, Kerala</h4>
+                    <p class="card-address">TC 25/1403/3, Athens Plaza, SS Kovil Road, Thampanoor, Trivandrum, Kerala 695001</p>
+
+                    <div class="button-stack">
+                        <a href="tel:9745936073" class="full-width-btn">9745936073</a>
+                        <a href="mailto:info@scopeindia.org" class="full-width-btn">info@scopeindia.org</a>
+                        <a href="#" class="full-width-btn">Location Route Map</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Technopark -->
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card info-padding h-100">
+                    <h4 class="card-title-red">SCOPE INDIA Technopark, Kerala</h4>
+                    <p class="card-address">Phase 1, Main Gate, Diamond Arcade, Near Technopark, Trivandrum</p>
+
+                    <div class="button-stack">
+                        <a href="tel:9745936073" class="full-width-btn">9745936073</a>
+                        <a href="mailto:technopark@scopeindia.org" class="full-width-btn">technopark@scopeindia.org</a>
+                        <a href="#" class="full-width-btn">Location Route Map</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card info-padding h-100">
+                    <h4 class="card-title-red">SCOPE INDIA Kochi, Kerala</h4>
+                    <p class="card-address">Vasanth Nagar Rd, near JLN Metro Station, Kaloor, Kochi, Kerala 682025</p>
+
+                    <div class="button-stack">
+                        <a href="tel:9745936073" class="full-width-btn">7592939481</a>
+                        <a href="mailto:info@scopeindia.org" class="full-width-btn">kochi@scopeindia.org</a>
+                        <a href="#" class="full-width-btn">Location Route Map</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card info-padding h-100">
+                    <h4 class="card-title-red">SCOPE INDIA Nagercoil 1,Tamil Nadu </h4>
+                    <p class="card-address">Near WCC College, Palace Rd, Nagercoil, Tamil Nadu 629001</p>
+
+                    <div class="button-stack">
+                        <a href="tel:9745936073" class="full-width-btn">8075536185</a>
+                        <a href="mailto:info@scopeindia.org" class="full-width-btn">ngl@scopeindia.org</a>
+                        <a href="#" class="full-width-btn">Location Route Map</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="custom-card info-padding h-100">
+                    <h4 class="card-title-red">SCOPE INDIA Nagercoil 2,Tamil Nadu </h4>
+                    <p class="card-address">Pharma Street, 5/2 Ward 28, Distillery Road, WCC Jn. Nagercoil</p>
+
+                    <div class="button-stack">
+                        <a href="tel:9745936073" class="full-width-btn">8075536185</a>
+                        <a href="mailto:info@scopeindia.org" class="full-width-btn">ngl@scopeindia.org</a>
+                        <a href="#" class="full-width-btn">Location Route Map</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<div th:replace="common/footer:: footer"></div>
+</body>
+</html>

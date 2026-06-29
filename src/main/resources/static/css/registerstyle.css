@@ -1,0 +1,98 @@
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #04114D;
+}
+
+
+.top-header {
+    background: linear-gradient(#0b1c5d, #04114D);
+    color: #f8c300;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 15px;
+    border-bottom: 1px solid #C7AC20;
+    border-top: 2px solid #C7AC20;
+}
+.sub-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+.sub-header h3 {
+    color: #04114D;
+    font-weight: bold;
+}
+
+.sub-header p {
+       font-family: Viga;
+        color: #0b27a8;
+        font-size: 120%;
+        font-weight: normal;
+        text-align: justify;
+        padding: 15px;
+        margin-top: -21px;
+        margin-bottom: 0px;
+}
+.form-section {
+    padding: 40px 0;
+}
+
+.scope-form .form-control {
+    height: 45px;
+    border: 2px solid #f8c300;
+    border-radius: 8px;
+}
+.gender-box {
+    background-color: #ffffff;
+    border: 2px solid #f8c300;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.gender-box input {
+    margin-left: 10px;
+}
+.field-card {
+    background-color: #ffffff;
+    border: 2px solid #f8c300;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+.field-card label {
+    color: #04114D;
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+}
+.field-card .form-control {
+    height: 45px;
+    border-radius: 6px;
+}
+.scope-submit-btn {
+     width: auto;
+     min-width: 260px;
+     background-color: #9C9C9C;
+     color: #ffffff;
+     border: 3px solid #f8c300;
+     border-radius: 10px;
+     padding: 10px 26px;
+     font-size: 16px;
+     font-weight: bold;
+     /*text-transform: uppercase;
+     cursor: pointer;*/
+     display: block;
+     margin: 20px auto;
+
+ }
+
+/* submit btn Hover effect */
+
+.scope-submit-btn:hover {
+    background-color: #f8c300;
+    color: #04114D;
+}
+

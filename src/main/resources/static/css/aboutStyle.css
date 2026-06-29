@@ -1,0 +1,111 @@
+/*
+:root {
+    --primary-blue: #04114d;
+    --secondary-blue: #0a21a5;
+    --accent-yellow: #f1c40f;
+    --text-dark: #0b2c6b;
+    --white: #ffffff;
+}
+*/
+
+/* Hero Section */
+.top-header {
+    background: linear-gradient(#0b1c5d, #04114D);
+    color: #f8c300;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 15px;
+
+    border-top: 2px solid #C7AC20;
+}
+
+
+         /*.container {
+                    max-width: 1050px;
+                    padding: 50px 20px;
+                }
+
+                *//* Bright Yellow Heading *//*
+                h1 {
+                    color: #ffcc00;
+                    font-family: 'Inter', sans-serif;
+                    font-weight: 800;
+                    font-size: 3.4rem;
+                    margin-bottom: 30px;
+                    *//*text-transform: uppercase;*//*
+                    letter-spacing: -1px;
+                }
+
+                *//* Muted Gold Hero Text *//*
+                .hero-text {
+                    color: #ffffff;  *//*Muted Gold/Greyish color from the 2nd image *//*
+                    font-size: 2.0rem;
+                    font-weight: 600;
+                    line-height: 1.1;
+                    margin-bottom: 40px;
+                }
+
+                *//* Darker, subtle text for the description *//*
+                .details-text {
+                    *//*color: #2a3152; *//**//* Darker blue-grey to match the dim effect *//*
+                    font-size: 1.05rem;
+                    line-height: 1.5;
+                    text-align: left; *//* Image has left-aligned paragraph text *//*
+                    margin-top: 50px;
+                    color: #ffffff;
+                }
+
+                *//* Gold highlights inside the description *//*
+                .description strong {
+                    color: #4a452c; *//* Muted gold for bolded words *//*
+                    font-weight: 800;
+                }*/
+.hero {
+    background-color: #0b1f6d;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Main yellow heading */
+.hero h1 {
+    color: #ffc107;
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+/* BIG paragraph (main content) */
+.hero h2 {
+    font-size: 30px;
+    line-height: 1.8;
+    font-weight: 700;
+
+    max-width: 1100px;   /* IMPORTANT for alignment */
+    margin: 0 auto;      /* center horizontally */
+    text-align: center;
+}
+
+/* Small paragraph block */
+.hero p {
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: 1px;
+    font-weight:bold;
+    max-width: 1150px;   /* keeps text in center block */
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Last line */
+.hero h3 {
+    font-size: 20px;
+    margin-top: 30px;
+    font-weight: 600;
+}                /* Responsive adjustments */
+                @media (max-width: 768px) {
+                    h1 { font-size: 2.2rem; }
+                    .hero-text { font-size: 1.4rem; }
+                    .description { font-size: 0.9rem; }
+                }

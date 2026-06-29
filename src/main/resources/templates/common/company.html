@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/companyStyle.css">
+</head>
+<body>
+<div th:fragment="company">
+    <div id="course_image_box">
+        <h4 id="course_h4">Get Globally Certified from SCOPE INDIA</h4>
+
+        <!-- Added a container for the logos -->
+        <div class="logo-container">
+            <img class="course_image" th:src="@{/images/microsoft.png}" alt="Microsoft">
+            <img class="course_image" th:src="@{/images/ibm.png}" alt="IBM">
+            <img class="course_image" th:src="@{/images/google.png}" alt="Google">
+            <img class="course_image" th:src="@{/images/amazon.png}" alt="Amazon">
+            <img class="course_image" th:src="@{/images/redhat.png}" alt="RedHat">
+            <img class="course_image" th:src="@{/images/istqb.png}" alt="ISTQB">
+            <img class="course_image" th:src="@{/images/cisco.png}" alt="Cisco">
+            <img class="course_image" th:src="@{/images/github.png}" alt="GitHub">
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>

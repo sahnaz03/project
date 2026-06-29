@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="/css/companyStyle.css">
+    <link rel="stylesheet" href="/css/courseStyle.css">
+    <link rel="stylesheet" href="/css/footerStyle.css">
+</head>
+<body>
+<div th:replace="common/header :: header"></div>
+<div class="top-header">
+    Your Career Partner!
+</div>
+<div class="sub-header">
+    <h3>Center for Software, Networking, & Cloud Education</h3>
+    <p>
+        One of India's best Training destinations for Software, Networking, DevOps and Cloud Computing courses with 18 years of Industrial experience. Over 1,000 students find their dream careers each year, and we have assisted more than 15,000 students so far.
+    </p>
+</div>
+<div th:replace="common/company ::company"></div>
+<div class="course-section">
+
+    <!-- Section 1 -->
+    <h2 class="section-title">Data Science, AI, & Data Analytics Courses</h2>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4"><div class="course-card">Data Science & AI Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Data Analytics Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Microsoft Power BI Course <span>▶</span></div></div>
+        </div>
+    </div>
+
+    <!-- Section 2 -->
+    <h2 class="section-title">AI Integrated Software Courses</h2>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4"><div class="course-card">Java Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Python Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">PHP Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">.Net Core Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">MERN Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">MEAN Full Stack AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Android/iOS Mobile App Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Website Designing AI Integrated Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">UI/UX Design AI Integrated Course <span>▶</span></div></div>
+        </div>
+    </div>
+
+    <!-- Section 3 -->
+    <h2 class="section-title">Networking, Server, Cloud, & DevOps Courses</h2>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4"><div class="course-card">DevOps Engineer Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Cisco Certified (CCNA) Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">AWS Architect Associate Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">MS Azure Cloud Administrator Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Red Hat (RHCSA) Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Red Hat (RHCE) Course <span>▶</span></div></div>
+            <div class="col-md-4"><div class="course-card">Networking, Server & Cloud Course <span>▶</span></div></div>
+        </div>
+    </div>
+
+</div>
+
+<div th:replace="common/footer:: footer"></div>
+</body>
+</html>
